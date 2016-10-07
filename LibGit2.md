@@ -16,13 +16,12 @@ Cloning a repository using libgit2, where url is the url of the repository and p
 
 Git_clone_options is a structure in libgit2 that can be used to add options to the clone method.
 
-`static int do_clone(const char *url, const char *path)
-{
-git_clone_options *options = NULL;
-	git_repository *repo = NULL;
-	int ret = git_clone(&repo, url, path, options );
-	git_repository_free(repo);
-	return ret;
+`statis int clone(const char* url, const char* path){
+     git_clone_options* options = null;
+     git_repository* repository = null;
+     int r = git_clone(&repository, url, path, options);
+     git_repository_free(repository);
+     return r;
 }`
 
 ### Add
