@@ -12,6 +12,18 @@ For this project, we will only be using a small subset of the libgit2 methods. T
 
 
 ### Clone
+Cloning a repository using libgit2, where url is the url of the repository and path the location of where to clone the repository.
+
+Git_clone_options is a structure in libgit2 that can be used to add options to the clone method.
+
+`static int do_clone(const char *url, const char *path)
+{
+        git_clone_options *options = NULL;
+	git_repository *repo = NULL;
+	int ret = git_clone(&repo, url, path, options );
+	git_repository_free(repo);
+	return ret;
+}`
 
 ### Add
 
